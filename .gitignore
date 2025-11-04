@@ -1,4 +1,4 @@
-# Sensitive configuration files
+# Sensitive files
 .env
 credentials.json
 token.pkl
@@ -7,11 +7,7 @@ token.pkl
 __pycache__/
 *.pyc
 
-# Virtual environments
+# Virtual environment
 venv/
-.env/
-.env.bak/
-
-# System files
-.DS_Store
-Thumbs.db
+env/
+*.egg-info/
